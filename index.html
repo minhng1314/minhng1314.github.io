@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyen Quang Minh, Software Engineer</title>
+<meta name="description" content="Software engineer in Hanoi building online learning products with Vue, Go and .NET. Selected work, experience and research.">
+<link rel="canonical" href="https://minhng1314.github.io/">
+<link rel="alternate" hreflang="en" href="https://minhng1314.github.io/">
+<link rel="alternate" hreflang="vi" href="https://minhng1314.github.io/vi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nguyen Quang Minh, Software Engineer">
+<meta property="og:description" content="Online learning products built with Vue, Go and .NET.">
+<meta property="og:url" content="https://minhng1314.github.io/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script>
+(() => {
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch { /* storage may be blocked */ }
+  document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">Nguyen Quang Minh</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <a href="/vi/" lang="vi" hreflang="vi" data-lang-link>Tiếng Việt</a>
+      <button type="button" data-theme-toggle aria-label="Switch between light and dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Nguyen Quang Minh</h1>
+      <p>Software engineer in Hanoi. I build online learning products, front end and back end, mostly with Vue, Go and .NET.</p>
+      <div class="actions">
+        <a class="button primary" href="mailto:minh.ng1314@gmail.com">Email me</a>
+        <a class="button" href="/assets/cv/Nguyen-Quang-Minh-CV.pdf" download>Download CV</a>
+        <a class="button" href="https://www.linkedin.com/in/minh-nguyen-607a42268/">LinkedIn</a>
+        <a class="button" href="https://github.com/minhng1314">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <p class="lead">Five features I built at EQuest Education Group.</p>
+
+      <article class="case">
+        <div>
+          <h3>Course combos that leave out what you already own</h3>
+          <p class="product">iSmart Hub, an online course store</p>
+          <dl class="facts">
+            <dt>Role</dt><dd>Front-end developer, Apr – Aug 2026</dd>
+            <dt>Built with</dt><dd>Vue 3, TypeScript, Pinia, Tailwind CSS</dd>
+            <dt>Status</dt><dd>In development, not yet released when I last worked on it</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Learners can buy courses one by one or as a combo. Someone who already owns part of a combo should only pay for the rest.</p>
+          <ul class="points">
+            <li>Built the whole combo flow on the front end, from the list page and details dialog to checkout.</li>
+            <li>Owned courses are removed from the order, and the combo is reloaded just before checkout so nobody buys a course that has gone off sale.</li>
+            <li>Also built the cart, purchase history and an invoice form with company lookup by tax ID.</li>
+            <li>Added an embedded mode so two other learning sites can show Hub courses inside their own pages.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>A contest leaderboard, from database to screen</h3>
+          <p class="product">iPro 2, a learning site for students and parents</p>
+          <dl class="facts">
+            <dt>Role</dt><dd>Full-stack developer, Feb – Mar 2026. A colleague had built an earlier contest for a sister product.</dd>
+            <dt>Built with</dt><dd>Vue 2, Go, MySQL</dd>
+            <dt>Status</dt><dd>Released</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">During a contest, students collect gems by studying and want to know where they stand, in the country and in their own region.</p>
+          <ul class="points">
+            <li>Ranked students with MySQL window functions. On equal scores, whoever got there first ranks higher.</li>
+            <li>The API always returns the student’s own rank, even when it falls outside the current page.</li>
+            <li>Gems from five activities, including lessons, daily challenges and login bonuses, count towards the contest while it runs.</li>
+            <li>Wrote a popup system that queues dialogs, so students confirm their address, verify their phone and collect their bonus one step at a time.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>One SCORM lesson, uploaded once and used across products</h3>
+          <p class="product">Content library, lesson player and admin site</p>
+          <dl class="facts">
+            <dt>Role</dt><dd>Full-stack developer, Jun – Oct 2025</dd>
+            <dt>Built with</dt><dd>.NET 7, Go, Vue 2, Quasar, MySQL, AWS S3</dd>
+            <dt>Status</dt><dd>Released</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Interactive lessons made in outside authoring tools come as SCORM packages. None of these systems could store, play or assign them.</p>
+          <ul class="points">
+            <li>Added SCORM to three systems, with back ends in .NET and Go, so one upload serves several products.</li>
+            <li>Packages of up to 300 MB are unpacked to S3 with the right file types. The launch page is found at any folder depth.</li>
+            <li>The storage folder is named after the file’s hash, so the same package always goes to the same place.</li>
+            <li>The player passes the learner, class and session in xAPI format, so results are recorded for the right person.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>Pronunciation practice in the browser</h3>
+          <p class="product">AI Speak, in the iPro and iTouch lesson player</p>
+          <dl class="facts">
+            <dt>Role</dt><dd>Front-end developer, Sep – Dec 2025. A colleague built the scoring API on top of a speech recognition service.</dd>
+            <dt>Built with</dt><dd>Vue 2, Web Audio API, MediaRecorder</dd>
+            <dt>Status</dt><dd>Released</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Students read a word or sentence aloud, then see which parts they said well and which need more work.</p>
+          <ul class="points">
+            <li>Recorded speech with MediaRecorder and drew the live waveform with the Web Audio API, with a countdown and automatic stop.</li>
+            <li>Coloured the result by each part of the word, with separate attempt limits for words and sentences.</li>
+            <li>Worked around browser recordings that lack a duration by decoding the audio to measure it.</li>
+            <li>Later brought the feature to iPro 2.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>Online classes that several groups can join</h3>
+          <p class="product">Admin system behind iPro and iTouch</p>
+          <dl class="facts">
+            <dt>Role</dt><dd>Full-stack developer, Apr – Nov 2026</dd>
+            <dt>Built with</dt><dd>.NET 7, Dapper, MySQL, Vue 2, Quasar</dd>
+            <dt>Status</dt><dd>Class linking and the Google Meet back end are released. The Google Meet screens and the Zoom upgrade were in pre-release testing in Nov 2026.</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Staff run live classes on different meeting platforms, and sometimes teach several classes in one session.</p>
+          <ul class="points">
+            <li>Built a tool that links sub classes to a main class by comparing the date, start and end time of each session.</li>
+            <li>Added Google Meet through the Google Calendar API: rooms are created on activation and removed when a class is cancelled.</li>
+            <li>Upgraded Zoom to register students in batches of 30, each with a personal link. If a batch fails, students are registered one by one.</li>
+            <li>Kept existing student links intact when only the teachers change.</li>
+          </ul>
+        </div>
+      </article>
+
+      <h3 class="more">Other products I worked on</h3>
+      <ul class="rows">
+        <li><h3>iPro</h3><p>Report of each class session for parents, purchase flow for AI features, and the Hub course catalogue inside the site. Vue 2 and Go.</p></li>
+        <li><h3>iTouch</h3><p>Rewrote session handling so expired sign-ins refresh quietly, even when many requests fail at once. Vue 2 and Go.</p></li>
+        <li><h3>iPro 2 lesson player</h3><p>Brought AI Speak over and connected it to the upgrade flow. Vue 2 and Go.</p></li>
+        <li><h3>Student information system</h3><p>New progress report formats for a group of K-12 schools. React, TypeScript, .NET 6 and SQL Server.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <ol class="rows">
+        <li>
+          <p class="when">Mar 2025 – present</p>
+          <div>
+            <h3>Software Engineer, EQuest Education Group</h3>
+            <p class="sub">Hanoi, Vietnam</p>
+            <ul>
+              <li>Develop and maintain learning management systems used by more than 5,000 primary and middle school students.</li>
+              <li>Work with business analysts to design features for students, parents and school staff.</li>
+              <li>Build reusable Vue components and REST APIs in Go and .NET.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Jul – Sep 2023</p>
+          <div>
+            <h3>Software Engineer Intern, CMC Global</h3>
+            <p class="sub">Hanoi, Vietnam</p>
+            <ul>
+              <li>Developed back-end features for a car-sharing provider in Singapore with Java, Spring Boot and PostgreSQL.</li>
+              <li>Wrote the data aggregation behind vehicle usage statistics.</li>
+              <li>Built a prototype book management service with Spring Boot and MySQL.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="research">
+    <div class="wrap">
+      <h2>Research, awards and education</h2>
+      <ul class="rows">
+        <li>
+          <p class="when">Paper, 2024</p>
+          <div>
+            <h3><a href="https://doi.org/10.1007/978-3-031-70819-0_10">TabGAN-powered Data Augmentation and Explainable Boosting-based Ensemble Learning for Intrusion Detection in Industrial Control Systems</a></h3>
+            <p class="sub">Co-author, ICCCI 2024, published by Springer</p>
+            <p>We generated synthetic samples of rare attacks with TabGAN and diffusion models, chose features with SHAP, and combined XGBoost, Random Forest and Extra Trees. In our experiments, the method scored 3.2% better than the most accurate existing one.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Awards</p>
+          <div>
+            <ul>
+              <li>Second prize, ACM-ICPC Vietnam Northern Regional Contest, 2022</li>
+              <li>Third prize in scientific research, VNU University of Engineering and Technology, 2024</li>
+              <li>Graduation thesis graded 9.8/10, with a certificate of merit from the university</li>
+              <li>Highest contest ratings: 1950 on Codeforces, 2046 on LeetCode (top 2.77%)</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">2020 – 2024</p>
+          <div>
+            <h3>BSc in Computer Science, with distinction</h3>
+            <p class="sub">University of Engineering and Technology, Vietnam National University, Hanoi</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2017 – 2020</p>
+          <div>
+            <h3>Specialised in Informatics</h3>
+            <p class="sub">High School for Gifted Students, Hanoi University of Science</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Skills</p>
+          <dl class="facts" style="margin-top:0">
+            <dt>Languages</dt><dd>TypeScript, JavaScript, Go, C#, Java, Python, C/C++, SQL</dd>
+            <dt>Frameworks</dt><dd>Vue, React, .NET, Echo, Spring Boot</dd>
+            <dt>Data</dt><dd>MySQL, SQL Server, PostgreSQL, Redis, pandas, NumPy</dd>
+          </dl>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Email is the easiest way to reach me, in English or Vietnamese.</p>
+      <ul>
+        <li><span class="label">Email</span> <a href="mailto:minh.ng1314@gmail.com">minh.ng1314@gmail.com</a></li>
+        <li><span class="label">LinkedIn</span> <a href="https://www.linkedin.com/in/minh-nguyen-607a42268/">linkedin.com/in/minh-nguyen-607a42268</a></li>
+        <li><span class="label">GitHub</span> <a href="https://github.com/minhng1314">github.com/minhng1314</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Product names belong to their owners. This is a personal site and does not speak for my employer.</p>
+  </div>
+</footer>
+</body>
+</html>

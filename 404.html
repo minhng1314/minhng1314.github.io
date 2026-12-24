@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script>
+(() => {
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch { /* storage may be blocked */ }
+  document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<main class="hero">
+  <div class="wrap">
+    <h1>Page not found</h1>
+    <p>The address may be mistyped, or the page has moved.<br><span lang="vi">Địa chỉ có thể bị gõ sai, hoặc trang đã được chuyển đi.</span></p>
+    <div class="actions">
+      <a class="button primary" href="/">Go to the home page</a>
+      <a class="button" href="/vi/" lang="vi">Về trang chủ</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

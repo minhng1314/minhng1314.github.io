@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyễn Quang Minh, Kỹ sư phần mềm</title>
+<meta name="description" content="Kỹ sư phần mềm tại Hà Nội, xây dựng sản phẩm học trực tuyến bằng Vue, Go và .NET. Dự án tiêu biểu, kinh nghiệm và nghiên cứu.">
+<link rel="canonical" href="https://minhng1314.github.io/vi/">
+<link rel="alternate" hreflang="en" href="https://minhng1314.github.io/">
+<link rel="alternate" hreflang="vi" href="https://minhng1314.github.io/vi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nguyễn Quang Minh, Kỹ sư phần mềm">
+<meta property="og:description" content="Sản phẩm học trực tuyến xây bằng Vue, Go và .NET.">
+<meta property="og:url" content="https://minhng1314.github.io/vi/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script>
+(() => {
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch { /* storage may be blocked */ }
+  document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();
+</script>
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/vi/">Nguyễn Quang Minh</a>
+    <nav class="site-nav" aria-label="Menu chính">
+      <a href="#work">Dự án</a>
+      <a href="#experience">Kinh nghiệm</a>
+      <a href="#research">Nghiên cứu</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+    <div class="tools">
+      <a href="/" lang="en" hreflang="en" data-lang-link>English</a>
+      <button type="button" data-theme-toggle aria-label="Đổi giao diện sáng hoặc tối">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Nguyễn Quang Minh</h1>
+      <p>Kỹ sư phần mềm tại Hà Nội. Tôi xây dựng sản phẩm học trực tuyến, cả frontend lẫn backend, chủ yếu bằng Vue, Go và .NET.</p>
+      <div class="actions">
+        <a class="button primary" href="mailto:minh.ng1314@gmail.com">Gửi email</a>
+        <a class="button" href="/assets/cv/Nguyen-Quang-Minh-CV.pdf" download>Tải CV</a>
+        <a class="button" href="https://www.linkedin.com/in/minh-nguyen-607a42268/">LinkedIn</a>
+        <a class="button" href="https://github.com/minhng1314">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <h2>Dự án tiêu biểu</h2>
+      <p class="lead">Năm tính năng tôi xây dựng tại EQuest Education Group.</p>
+
+      <article class="case">
+        <div>
+          <h3>Combo khóa học tự loại khóa đã sở hữu</h3>
+          <p class="product">iSmart Hub, cửa hàng khóa học trực tuyến</p>
+          <dl class="facts">
+            <dt>Vai trò</dt><dd>Lập trình viên frontend, 04 – 08/2026</dd>
+            <dt>Công nghệ</dt><dd>Vue 3, TypeScript, Pinia, Tailwind CSS</dd>
+            <dt>Trạng thái</dt><dd>Đang phát triển, chưa phát hành ở thời điểm tôi tham gia gần nhất</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Học viên có thể mua lẻ từng khóa hoặc mua theo combo. Người đã có một phần combo thì chỉ nên trả tiền cho phần còn lại.</p>
+          <ul class="points">
+            <li>Xây trọn luồng combo ở frontend, từ trang danh sách, hộp thoại chi tiết đến thanh toán.</li>
+            <li>Khóa đã sở hữu được loại khỏi đơn. Combo được tải lại ngay trước khi thanh toán để không ai mua phải khóa đã ngừng bán.</li>
+            <li>Xây giỏ hàng, lịch sử mua và form hóa đơn có tra cứu công ty theo mã số thuế.</li>
+            <li>Thêm chế độ nhúng để hai trang học khác hiển thị khóa học của Hub ngay trong trang của họ.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>Bảng xếp hạng cuộc thi, từ cơ sở dữ liệu đến giao diện</h3>
+          <p class="product">iPro 2, trang học cho học sinh và phụ huynh</p>
+          <dl class="facts">
+            <dt>Vai trò</dt><dd>Lập trình viên full-stack, 02 – 03/2026. Trước đó một đồng nghiệp đã làm cuộc thi cho sản phẩm cùng nhóm.</dd>
+            <dt>Công nghệ</dt><dd>Vue 2, Go, MySQL</dd>
+            <dt>Trạng thái</dt><dd>Đã phát hành</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Trong cuộc thi, học sinh học bài để tích gem và muốn biết mình đứng thứ mấy trên toàn quốc và trong khu vực.</p>
+          <ul class="points">
+            <li>Xếp hạng bằng window function của MySQL. Nếu bằng điểm, ai đạt trước thì xếp trên.</li>
+            <li>API luôn trả về thứ hạng của chính học sinh, kể cả khi nằm ngoài trang đang xem.</li>
+            <li>Khi cuộc thi diễn ra, gem từ năm loại hoạt động được tính vào bảng xếp hạng, trong đó có bài học, thử thách hằng ngày và quà đăng nhập.</li>
+            <li>Viết hệ thống popup có hàng đợi, để học sinh lần lượt cập nhật địa chỉ, xác thực điện thoại rồi nhận quà.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>Bài học SCORM tải lên một lần, dùng cho nhiều sản phẩm</h3>
+          <p class="product">Kho nội dung, trình phát bài học và trang quản trị</p>
+          <dl class="facts">
+            <dt>Vai trò</dt><dd>Lập trình viên full-stack, 06 – 10/2025</dd>
+            <dt>Công nghệ</dt><dd>.NET 7, Go, Vue 2, Quasar, MySQL, AWS S3</dd>
+            <dt>Trạng thái</dt><dd>Đã phát hành</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Bài học tương tác soạn bằng công cụ bên ngoài được đóng gói theo chuẩn SCORM. Trước đó, các hệ thống này chưa lưu, phát hay giao được loại bài này.</p>
+          <ul class="points">
+            <li>Đưa SCORM vào ba hệ thống, với backend viết bằng .NET và Go, để một lần tải lên phục vụ nhiều sản phẩm.</li>
+            <li>Gói tối đa 300 MB được giải nén lên S3 với đúng loại file. Hệ thống tự tìm trang khởi chạy ở mọi cấp thư mục.</li>
+            <li>Tên thư mục lưu trữ lấy theo mã băm của file, nên cùng một gói luôn về cùng một chỗ.</li>
+            <li>Trình phát gửi thông tin học sinh, lớp và buổi học theo chuẩn xAPI, để kết quả được ghi đúng người.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>Luyện phát âm ngay trên trình duyệt</h3>
+          <p class="product">AI Speak, trong trình phát bài học của iPro và iTouch</p>
+          <dl class="facts">
+            <dt>Vai trò</dt><dd>Lập trình viên frontend, 09 – 12/2025. API chấm điểm do đồng nghiệp xây trên một dịch vụ nhận dạng giọng nói.</dd>
+            <dt>Công nghệ</dt><dd>Vue 2, Web Audio API, MediaRecorder</dd>
+            <dt>Trạng thái</dt><dd>Đã phát hành</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Học sinh đọc to một từ hoặc câu, rồi xem phần nào mình đọc tốt và phần nào cần luyện thêm.</p>
+          <ul class="points">
+            <li>Ghi âm bằng MediaRecorder và vẽ sóng âm trực tiếp bằng Web Audio API, có đếm ngược và tự dừng.</li>
+            <li>Tô màu kết quả theo từng phần của từ, giới hạn lượt riêng cho từ và câu.</li>
+            <li>Xử lý trường hợp file ghi từ trình duyệt thiếu thời lượng bằng cách giải mã âm thanh để đo.</li>
+            <li>Sau đó đưa tính năng sang iPro 2.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3>Lớp học trực tuyến cho nhiều lớp cùng tham gia</h3>
+          <p class="product">Hệ thống quản trị của iPro và iTouch</p>
+          <dl class="facts">
+            <dt>Vai trò</dt><dd>Lập trình viên full-stack, 04 – 11/2026</dd>
+            <dt>Công nghệ</dt><dd>.NET 7, Dapper, MySQL, Vue 2, Quasar</dd>
+            <dt>Trạng thái</dt><dd>Ghép lớp và backend Google Meet đã phát hành. Giao diện Google Meet và nâng cấp Zoom còn thử nghiệm trước phát hành ở thời điểm 11/2026.</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="problem">Đội vận hành mở lớp trực tuyến trên nhiều nền tảng họp, và đôi khi dạy chung nhiều lớp trong một buổi.</p>
+          <ul class="points">
+            <li>Xây công cụ ghép lớp phụ vào lớp chính bằng cách so ngày, giờ bắt đầu và giờ kết thúc của từng buổi.</li>
+            <li>Thêm Google Meet qua Google Calendar API: phòng được tạo khi kích hoạt và xóa khi lớp bị hủy.</li>
+            <li>Nâng cấp Zoom để đăng ký học sinh theo nhóm 30 người, mỗi em một link riêng. Nếu cả nhóm lỗi, hệ thống đăng ký từng em.</li>
+            <li>Giữ nguyên link của học sinh khi chỉ thay đổi giáo viên.</li>
+          </ul>
+        </div>
+      </article>
+
+      <h3 class="more">Các sản phẩm khác tôi tham gia</h3>
+      <ul class="rows">
+        <li><h3>iPro</h3><p>Báo cáo từng buổi học cho phụ huynh, luồng mua tính năng AI và danh mục khóa học Hub ngay trong trang. Vue 2 và Go.</p></li>
+        <li><h3>iTouch</h3><p>Viết lại phần quản lý phiên để tự làm mới đăng nhập hết hạn, kể cả khi nhiều yêu cầu lỗi cùng lúc. Vue 2 và Go.</p></li>
+        <li><h3>Trình phát bài học iPro 2</h3><p>Đưa AI Speak sang và nối với luồng nâng cấp gói. Vue 2 và Go.</p></li>
+        <li><h3>Hệ thống quản lý học sinh</h3><p>Mẫu báo cáo tiến bộ mới cho một nhóm trường liên cấp. React, TypeScript, .NET 6 và SQL Server.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <h2>Kinh nghiệm</h2>
+      <ol class="rows">
+        <li>
+          <p class="when">03/2025 – nay</p>
+          <div>
+            <h3>Kỹ sư phần mềm, EQuest Education Group</h3>
+            <p class="sub">Hà Nội, Việt Nam</p>
+            <ul>
+              <li>Phát triển và bảo trì các hệ thống quản lý học tập phục vụ hơn 5.000 học sinh tiểu học và trung học cơ sở.</li>
+              <li>Làm việc với chuyên viên phân tích nghiệp vụ để thiết kế tính năng cho học sinh, phụ huynh và nhà trường.</li>
+              <li>Xây component Vue dùng lại được và REST API bằng Go, .NET.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">07 – 09/2023</p>
+          <div>
+            <h3>Thực tập sinh kỹ sư phần mềm, CMC Global</h3>
+            <p class="sub">Hà Nội, Việt Nam</p>
+            <ul>
+              <li>Phát triển tính năng backend cho một công ty chia sẻ xe tại Singapore bằng Java, Spring Boot và PostgreSQL.</li>
+              <li>Viết phần tổng hợp dữ liệu cho thống kê sử dụng xe.</li>
+              <li>Xây bản thử nghiệm dịch vụ quản lý sách bằng Spring Boot và MySQL.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="research">
+    <div class="wrap">
+      <h2>Nghiên cứu, giải thưởng và học vấn</h2>
+      <ul class="rows">
+        <li>
+          <p class="when">Bài báo, 2024</p>
+          <div>
+            <h3 lang="en"><a href="https://doi.org/10.1007/978-3-031-70819-0_10">TabGAN-powered Data Augmentation and Explainable Boosting-based Ensemble Learning for Intrusion Detection in Industrial Control Systems</a></h3>
+            <p class="sub">Đồng tác giả, hội nghị ICCCI 2024, Springer xuất bản</p>
+            <p>Nhóm tạo thêm mẫu cho các kiểu tấn công hiếm bằng TabGAN và mô hình khuếch tán, chọn đặc trưng bằng SHAP, rồi kết hợp XGBoost, Random Forest và Extra Trees. Trong thực nghiệm, phương pháp này cho kết quả tốt hơn 3,2% so với phương pháp chính xác nhất trước đó.</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Giải thưởng</p>
+          <div>
+            <ul>
+              <li>Giải Nhì ACM-ICPC khu vực miền Bắc Việt Nam, 2022</li>
+              <li>Giải Ba nghiên cứu khoa học, Trường Đại học Công nghệ, ĐHQGHN, 2024</li>
+              <li>Khóa luận tốt nghiệp 9,8/10, được nhà trường tặng giấy khen</li>
+              <li>Điểm thi đấu cao nhất: 1950 trên Codeforces, 2046 trên LeetCode (top 2,77%)</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">2020 – 2024</p>
+          <div>
+            <h3>Cử nhân Khoa học máy tính, loại Giỏi</h3>
+            <p class="sub">Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">2017 – 2020</p>
+          <div>
+            <h3>Chuyên Tin</h3>
+            <p class="sub">Trường THPT chuyên Khoa học Tự nhiên, Hà Nội</p>
+          </div>
+        </li>
+        <li>
+          <p class="when">Kỹ năng</p>
+          <dl class="facts" style="margin-top:0">
+            <dt>Ngôn ngữ</dt><dd>TypeScript, JavaScript, Go, C#, Java, Python, C/C++, SQL</dd>
+            <dt>Framework</dt><dd>Vue, React, .NET, Echo, Spring Boot</dd>
+            <dt>Dữ liệu</dt><dd>MySQL, SQL Server, PostgreSQL, Redis, pandas, NumPy</dd>
+          </dl>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <h2>Liên hệ</h2>
+      <p>Cách nhanh nhất là gửi email cho tôi, bằng tiếng Việt hoặc tiếng Anh.</p>
+      <ul>
+        <li><span class="label">Email</span> <a href="mailto:minh.ng1314@gmail.com">minh.ng1314@gmail.com</a></li>
+        <li><span class="label">LinkedIn</span> <a href="https://www.linkedin.com/in/minh-nguyen-607a42268/">linkedin.com/in/minh-nguyen-607a42268</a></li>
+        <li><span class="label">GitHub</span> <a href="https://github.com/minhng1314">github.com/minhng1314</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Tên sản phẩm thuộc về chủ sở hữu của chúng. Đây là trang cá nhân, không đại diện cho công ty tôi làm việc.</p>
+  </div>
+</footer>
+</body>
+</html>
